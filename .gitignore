@@ -1,0 +1,35 @@
+# Ignore everything in the root by default
+/*
+
+# ---------------------------------------------------
+# EXCLUSIONS (Folders/Files we DO want on GitHub)
+# ---------------------------------------------------
+!/frontend/
+!/backend/
+!/README.md
+!/.gitignore
+
+# ---------------------------------------------------
+# NESTED IGNORES (Things to ignore inside frontend/backend)
+# ---------------------------------------------------
+
+# Node.js / React (Frontend)
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+frontend/.eslintcache
+*.log
+
+# Python / Flask (Backend)
+__pycache__/
+*.py[cod]
+*$py.class
+backend/venv/
+backend/env/
+.env
+.pytest_cache/
+
+# System Artifacts
+.DS_Store
+Thumbs.db
